@@ -1,0 +1,29 @@
+{
+  "title": "Current Participants",
+  "search": "Search...",
+  "searchBy": "Search by",
+  "noParticipants": "No participants, create new or upload existing local files",
+  "actions": {
+    "createParticipant": "Create participant"
+  },
+  "participant": {
+    "name": "Participant name",
+    "dateOfBirth": "Date of birth",
+    "gender": "Gender",
+    "maritalStatus": "Marital status",
+    "occupation": "Occupation",
+    "education": "Education",
+    "specialHabits": "Special habits",
+    "complaints": "Complaints",
+    "takesMedicine": "Takes medicine",
+    "medicines": "Medicines",
+    "trainingSessions": "Training sessions"
+  },
+  "onBoarding": {
+    "search": "You can search participants here.",
+    "searchBy": "Select the field you'd like to search by.",
+    "createParticipant": "Click here to create a new participant.",
+    "uploadParticipants": "Upload participant data from a local file.",
+    "downloadParticipants": "Click here to download participant data locally."
+  }
+}

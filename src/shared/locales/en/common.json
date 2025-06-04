@@ -1,0 +1,24 @@
+{
+  "participantsCount": "Participants count",
+  "language": "Language",
+  "choose": "Choose...",
+  "navigation": {
+    "home": "Home",
+    "trainingGames": "Training games",
+    "trainingWords": "Training words"
+  },
+  "actions": {
+    "upload": "Upload files",
+    "download": "Download",
+    "back": "Back",
+    "close": "Close",
+    "last": "Finish",
+    "next": "Next",
+    "skip": "Skip",
+    "finish": "Finish",
+    "nextLabelWithProgress": "Next (Step {{currentStep}} of {{totalSteps}})"
+  },
+  "table": {
+    "options": "Options"
+  }
+}

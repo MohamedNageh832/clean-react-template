@@ -1,0 +1,24 @@
+{
+  "participantsCount": "عدد المشاركين",
+  "language": "اللغة",
+  "choose": "اختر...",
+  "navigation": {
+    "home": "الرئيسية",
+    "trainingGames": "الألعاب",
+    "trainingWords": "كلمات التدريب"
+  },
+  "actions": {
+    "upload": "رفع ملفات",
+    "download": "تحميل",
+    "back": "السابق",
+    "close": "اغلاق",
+    "last": "انهاء",
+    "next": "التالي",
+    "skip": "تخطي",
+    "finish": "انهاء",
+    "nextLabelWithProgress": "التالي (الخطوة {{currentStep}} من {{totalSteps}})"
+  },
+  "table": {
+    "options": "الخيارات"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "المشاركين الحاليين",
+  "search": "بحث...",
+  "searchBy": "بحث ب",
+  "noParticipants": "لا يوجد مشاركين اضف مشاركين جدد او قم برفع ملفات مشاركين موجودة بالفعل",
+  "actions": {
+    "createParticipant": "اضف مشارك جديد"
+  },
+  "participant": {
+    "name": "اسم المشارك",
+    "dateOfBirth": "تاريخ الميلاد",
+    "gender": "النوع",
+    "maritalStatus": "الحالة الاجتماعية",
+    "occupation": "الوظيفة",
+    "education": "المؤهل الدراسي",
+    "specialHabits": "عادات خاصة",
+    "complaints": "يشتكي من",
+    "takesMedicine": "يأخذ علاج",
+    "medicines": "الادوية",
+    "trainingSessions": "عدد مرات اللعب"
+  },
+  "onBoarding": {
+    "search": "يمكنك البحث عن المشاركين هنا.",
+    "searchBy": "اختر الحقل الذي ترغب في البحث من خلاله.",
+    "createParticipant": "انقر هنا لإنشاء مشارك جديد.",
+    "uploadParticipants": "قم برفع بيانات المشاركين من ملف محلي.",
+    "downloadParticipants": "انقر هنا لتحميل بيانات المشاركين بشكل محلي."
+  }
+}
