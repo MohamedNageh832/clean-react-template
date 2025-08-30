@@ -1,3 +1,5 @@
+// Types and validations
+
 import { COMPLAINTS, GENDER } from "@/shared/constants";
 import { z } from "zod";
 import { MARITAL_STATUS, SPECIAL_HABITS } from "./constants";
